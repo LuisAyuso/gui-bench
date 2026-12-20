@@ -8,7 +8,7 @@ publish = false
 [workspace]
 
 [dependencies]
-dfui = "0.3.2"
+dfui = "0.4.1"
 
 [profile.release]
 debug = 1

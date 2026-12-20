@@ -1,5 +1,9 @@
 # gui-bench
 
+> This fork of [zortax/gui-bench](https://github.com/zortax/gui-bench) adds
+> [dfui](https://github.com/LuisAyuso/dfui) (`apps/dfui`); the rest follows
+> upstream.
+
 Benchmarks of Rust GUI frameworks under [fakeland](https://github.com/zortax/fakeland), a headless
 Wayland compositor that sends real input and times every frame.
 
@@ -65,6 +69,7 @@ To keep a run short:
 | floem | floem at `1351ffb` | vger, wgpu |
 | iced | iced 0.14.0 | wgpu |
 | egui | eframe 0.37.0 | wgpu |
+| dfui | dfui 0.3.2 | analytic shapes and glyphs in one shader, wgpu |
 | dioxus | dioxus-native 0.8.0-alpha.4 (Blitz) | vello-gpu, wgpu |
 | lorelei | lorelei at `17635c1` (its crates are still named `bough`) | CPU, `wl_shm` buffers |
 | tauri | Tauri 2.13.0 with SolidJS 1.9.20, as the web-stack reference | WebKitGTK 2.52 |

@@ -78,6 +78,12 @@ Flagged parts carry their name in `run.json`.
 | tauri | switch, menu | – | Written as on the web: a `button role=switch`, and a conditionally rendered absolute box for the menu. |
 | tauri | window | – | No decorations, so the page starts at the top of the window. |
 | tauri | renderer | `renderer` | The app sets `WEBKIT_DISABLE_DMABUF_RENDERER=1` unless the environment sets it. With the DMA-BUF renderer, WebKitGTK on Wayland with the NVIDIA driver presents 60 frames per second on a 144 Hz output; turning it off there is common practice for Tauri apps. This host is that worst case for Tauri: other platforms need no such switch. |
+| dfui | hover color | – | Buttons have no hover color: a hovered button blends 10 % of its content color into its fill over a short fade. Nav items lighten and order rows darken instead of taking `NAV_HOVER` and `ROW_HOVER`. |
+| dfui | spinner | – | `spinner()` is a spiral that draws in and out, not the turned square of the spec. |
+| dfui | chart | – | The plot is one widget that paints the grid lines and bars, as a canvas would; `row`s of boxes cannot put the grid behind the bars. |
+| dfui | font | – | dfui bundles DejaVu Sans in two weights; semibold and bold are both its bold. |
+| dfui | list sort | – | `list` keeps the first visible row in place by key across rebuilds. The keys include the sort, so sorting shows a new list from its top instead of following row 0 to the end. |
+| dfui | corners | – | One radius per box: the header of the orders rounds all four corners. |
 | zgui | – | – | None. |
 
 ## Known defects that the apps do not work around

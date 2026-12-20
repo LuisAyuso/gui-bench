@@ -222,6 +222,16 @@ pub const ALL: &[Framework] = &[
         flags: EGUI,
     },
     Framework {
+        name: "dfui",
+        app: "dfui",
+        package: "dfui",
+        build: "",
+        marks: false,
+        default: true,
+        full: true,
+        flags: NO_FLAGS,
+    },
+    Framework {
         name: "dioxus",
         app: "dioxus",
         package: "dioxus-native",
